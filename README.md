@@ -112,7 +112,7 @@ Trial-level files (`trials.csv`, `*_trials*.csv`, `*_cache*.pkl`, `video_timeser
 
 ## Team
 
-Team 05: [author names]
+Team 05: Valentin Jin, Shuai Luo, Chuan Li
 
 Code and text were drafted with an AI assistant (Claude, Anthropic); the team ran all analyses.
 

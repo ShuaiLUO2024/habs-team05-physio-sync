@@ -114,8 +114,6 @@ Trial-level files (`trials.csv`, `*_trials*.csv`, `*_cache*.pkl`, `video_timeser
 
 Team 05: Valentin Jin, Shuai Luo, Chuan Li
 
-Code and text were drafted with an AI assistant (Claude, Anthropic); the team ran all analyses.
-
 ## License
 
 Code: MIT (see [LICENSE](LICENSE)). The HABS dataset is distributed under its own licence.
